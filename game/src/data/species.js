@@ -1,0 +1,29 @@
+// 24 spesies perairan Nusantara: habitat spot, jam aktif, umpan favorit, harga pasar per kg.
+export const SPECIES = [
+  { id:'bandeng', name:'Bandeng', latin:'Chanos chanos', spots:['muara','dermaga'], hours:[6,11], bait:'lumut', price:42000, kg:[0.4,2.2], fight:0.35, body:'#cfd8dc', fin:'#90a4ae', pattern:'plain', rarity:'Umum' },
+  { id:'belanak', name:'Belanak', latin:'Moolgarda seheli', spots:['muara','bakau'], hours:[6,12], bait:'lumut', price:38000, kg:[0.2,1.1], fight:0.3, body:'#b0bec5', fin:'#78909c', pattern:'stripe', rarity:'Umum' },
+  { id:'kakap-putih', name:'Kakap Putih', latin:'Lates calcarifer', spots:['muara','bakau','dermaga'], hours:[16,20], bait:'udang', price:95000, kg:[0.8,6.5], fight:0.72, body:'#e8eef2', fin:'#b8c9d4', pattern:'plain', rarity:'Langka' },
+  { id:'kakap-merah', name:'Kakap Merah', latin:'Lutjanus argentimaculatus', spots:['karang','bagan'], hours:[15,20], bait:'udang', price:110000, kg:[0.7,5.8], fight:0.7, body:'#e2603f', fin:'#b23c22', pattern:'plain', rarity:'Langka' },
+  { id:'kerapu-macan', name:'Kerapu Macan', latin:'Epinephelus fuscoguttatus', spots:['karang','bagan'], hours:[16,20], bait:'cumi-umpan', price:165000, kg:[1.2,11.0], fight:0.9, body:'#8a6b45', fin:'#5d4630', pattern:'spots', rarity:'Epik' },
+  { id:'kerapu-sunu', name:'Kerapu Sunu', latin:'Plectropomus leopardus', spots:['karang','laut-lepas'], hours:[14,19], bait:'cumi-umpan', price:210000, kg:[0.9,7.5], fight:0.85, body:'#d94f3d', fin:'#a83224', pattern:'dots-blue', rarity:'Epik' },
+  { id:'tongkol', name:'Tongkol', latin:'Euthynnus affinis', spots:['laut-lepas','bagan'], hours:[6,10], bait:'ikan-kecil', price:48000, kg:[0.5,3.4], fight:0.62, body:'#3f6d8e', fin:'#274b63', pattern:'stripe', rarity:'Umum' },
+  { id:'tenggiri', name:'Tenggiri', latin:'Scomberomorus commerson', spots:['laut-lepas','karang'], hours:[6,11], bait:'ikan-kecil', price:88000, kg:[0.8,8.0], fight:0.88, body:'#7fa6b8', fin:'#4d7285', pattern:'stripe', rarity:'Langka' },
+  { id:'kembung', name:'Kembung', latin:'Rastrelliger kanagurta', spots:['bagan','dermaga'], hours:[17,20], bait:'lumut', price:34000, kg:[0.1,0.6], fight:0.22, body:'#9db8c4', fin:'#6d8b99', pattern:'stripe', rarity:'Umum' },
+  { id:'selar', name:'Selar Kuning', latin:'Selaroides leptolepis', spots:['bagan','dermaga'], hours:[17,20], bait:'lumut', price:36000, kg:[0.1,0.7], fight:0.24, body:'#c9c25e', fin:'#9a9438', pattern:'stripe', rarity:'Umum' },
+  { id:'baronang', name:'Baronang', latin:'Siganus canaliculatus', spots:['karang','bakau'], hours:[7,13], bait:'lumut', price:65000, kg:[0.2,1.4], fight:0.4, body:'#a8a06a', fin:'#7a7448', pattern:'dots', rarity:'Umum' },
+  { id:'kuwe', name:'Kuwe Gerong', latin:'Caranx ignobilis', spots:['karang','laut-lepas'], hours:[15,20], bait:'ikan-kecil', price:98000, kg:[1.0,14.0], fight:0.95, body:'#6e7f8a', fin:'#47565f', pattern:'plain', rarity:'Epik' },
+  { id:'cumi', name:'Cumi-Cumi', latin:'Loligo duvaucelii', spots:['bagan','dermaga'], hours:[18,20], bait:'cumi-umpan', price:78000, kg:[0.2,1.6], fight:0.38, body:'#d9b8c9', fin:'#b0839c', pattern:'dots', rarity:'Umum' },
+  { id:'rajungan', name:'Rajungan', latin:'Portunus pelagicus', spots:['bakau','muara'], hours:[16,20], bait:'udang', price:125000, kg:[0.2,0.9], fight:0.3, body:'#4f7fa8', fin:'#35607f', pattern:'spots', rarity:'Langka' },
+  { id:'udang-windu', name:'Udang Windu', latin:'Penaeus monodon', spots:['bakau','muara'], hours:[17,20], bait:'lumut', price:145000, kg:[0.05,0.35], fight:0.18, body:'#7a6a52', fin:'#574a38', pattern:'stripe', rarity:'Langka' },
+  { id:'lele-laut', name:'Sembilang', latin:'Plotosus canius', spots:['muara','bakau'], hours:[17,20], bait:'udang', price:52000, kg:[0.4,3.0], fight:0.5, body:'#5a5148', fin:'#3d362f', pattern:'plain', rarity:'Umum' },
+  { id:'pari', name:'Pari Kembang', latin:'Neotrygon kuhlii', spots:['karang','laut-lepas'], hours:[14,18], bait:'udang', price:72000, kg:[1.5,9.0], fight:0.8, body:'#8d99a6', fin:'#64707c', pattern:'dots-blue', rarity:'Langka' },
+  { id:'hiu-karang', name:'Hiu Karang', latin:'Triaenodon obesus', spots:['laut-lepas'], hours:[17,20], bait:'ikan-kecil', price:135000, kg:[3.0,18.0], fight:1.0, body:'#7d8b96', fin:'#55636d', pattern:'plain', rarity:'Legendaris' },
+  { id:'marlin', name:'Marlin Biru', latin:'Makaira mazara', spots:['laut-lepas'], hours:[7,12], bait:'ikan-kecil', price:180000, kg:[4.0,32.0], fight:1.0, body:'#2e5f8a', fin:'#1d4062', pattern:'stripe', rarity:'Legendaris' },
+  { id:'napoleon', name:'Napoleon Wrasse', latin:'Cheilinus undulatus', spots:['karang'], hours:[9,15], bait:'cumi-umpan', price:240000, kg:[2.0,16.0], fight:0.92, body:'#3f8a7a', fin:'#2a6154', pattern:'spots', rarity:'Legendaris' },
+  { id:'gabus', name:'Gabus Rawa', latin:'Channa striata', spots:['bakau','muara'], hours:[6,10], bait:'udang', price:58000, kg:[0.4,2.8], fight:0.55, body:'#4a5a48', fin:'#33402f', pattern:'stripe', rarity:'Umum' },
+  { id:'tembang', name:'Tembang', latin:'Sardinella fimbriata', spots:['bagan','dermaga','laut-lepas'], hours:[16,20], bait:'lumut', price:28000, kg:[0.05,0.4], fight:0.15, body:'#b8c8d0', fin:'#8aa0ac', pattern:'plain', rarity:'Umum' },
+  { id:'layur', name:'Layur', latin:'Trichiurus lepturus', spots:['bagan','laut-lepas'], hours:[18,20], bait:'ikan-kecil', price:62000, kg:[0.3,2.4], fight:0.58, body:'#c7ccd1', fin:'#9aa2a9', pattern:'plain', rarity:'Langka' },
+  { id:'bawal', name:'Bawal Putih', latin:'Pampus argenteus', spots:['muara','dermaga','bagan'], hours:[8,14], bait:'udang', price:105000, kg:[0.3,2.0], fight:0.48, body:'#dfe6ea', fin:'#b4c2ca', pattern:'plain', rarity:'Langka' },
+];
+export const speciesById = (id) => SPECIES.find((s) => s.id === id);
+export const RARITY_COLOR = { Umum:'#9fb6c3', Langka:'#4fc3f7', Epik:'#ba68c8', Legendaris:'#ffb300' };
